@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>wg999官网打开是老网址_访问入口说明_旧网址与最新地址指引</title>
+<meta name="description" content="wg999官网打开是老网址怎么办？本站整理wg999旧网址访问入口说明、浏览器缓存排查、域名跳转与最新地址核对方法，帮助用户快速确认页面来源。">
+<meta name="keywords" content="wg999官网打开是老网址,wg999最新地址,wg999入口说明,wg999旧网址">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="wg999官网打开是老网址_访问入口说明_旧网址与最新地址指引">
+<meta property="og:description" content="wg999官网打开是老网址时如何判断页面来源？本页提供入口指引、缓存清理、跳转核查与常见问答。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#1f4fd8;
+  --brand-2:#0b2a7a;
+  --accent:#f0a93b;
+  --ink:#16203a;
+  --ink-soft:#4c5872;
+  --line:#dde3f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --ok:#1b8f5a;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(20,40,90,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding:0 1.1rem}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:0}
+
+/* 顶部进度条 */
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:80;transition:width .1s linear}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:70;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 1.1rem;max-width:1180px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--brand-2)}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#3f7bff);color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:700}
+nav.main{display:flex;align-items:center;gap:.3rem}
+nav.main a{
+  color:var(--ink-soft);font-size:.93rem;padding:.45rem .7rem;border-radius:9px;transition:.2s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#eaf0ff;color:var(--brand-2);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:40px;cursor:pointer;position:relative}
+.burger span{position:absolute;left:11px;right:11px;height:2px;background:var(--ink);transition:.25s}
+.burger span:nth-child(1){top:13px}
+.burger span:nth-child(2){top:19px}
+.burger span:nth-child(3){top:25px}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(63,123,255,.28),transparent 60%),
+    radial-gradient(700px 380px at 5% 110%,rgba(240,169,59,.20),transparent 60%),
+    linear-gradient(160deg,#0d1f52,#16357f 55%,#1f4fd8);
+  color:#fff;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero:after{content:"";position:absolute;inset:0;background:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="60" height="60"><circle cx="2" cy="2" r="1" fill="rgba(255,255,255,.14)"/></svg>');opacity:.5}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:2}
+.kicker{display:inline-block;font-size:.78rem;letter-spacing:2px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem}
+h1{font-size:clamp(1.7rem,4vw,2.65rem);line-height:1.3;margin:0 0 1rem;font-weight:800;letter-spacing:-.5px}
+.hero p.lead{font-size:1.03rem;color:#d8e3ff;max-width:38em;margin:0 0 1.5rem}
+.btns{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:11px;
+  font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#22160a}
+.btn-primary:hover{background:#ffbe5c;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.14);text-decoration:none}
+.hero-card{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.24);border-radius:var(--radius);padding:1.3rem;backdrop-filter:blur(6px)}
+.hero-card h2{font-size:1rem;margin:0 0 .7rem;color:#fff}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.9rem;color:#e2eaff}
+.hero-card li{padding:.4rem 0;border-bottom:1px dashed rgba(255,255,255,.18);display:flex;gap:.5rem}
+.hero-card li:last-child{border-bottom:0}
+.dot{color:var(--accent);font-weight:700}
+
+/* Stats strip */
+.stats{background:#fff;border-bottom:1px solid var(--line)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0}
+.stat{text-align:center}
+.stat b{display:block;font-size:1.55rem;color:var(--brand-2);font-weight:800}
+.stat span{font-size:.83rem;color:var(--ink-soft)}
+
+/* Section */
+section{padding:3rem 0}
+.sec-head{max-width:44rem;margin-bottom:1.6rem}
+.sec-head .eyebrow{color:var(--brand);font-size:.8rem;font-weight:700;letter-spacing:1.6px;text-transform:uppercase}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:.35rem 0 .7rem;font-weight:800;letter-spacing:-.3px}
+.sec-head p{color:var(--ink-soft);margin:0;font-size:.97rem}
+h3{font-size:1.1rem;margin:0 0 .5rem;font-weight:700}
+
+/* 文章两栏 */
+.two-col{display:grid;grid-template-columns:1.6fr 1fr;gap:1.8rem;align-items:start}
+.prose p{margin:0 0 1rem;color:var(--ink-soft);font-size:.98rem}
+.prose p strong{color:var(--ink)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.side-list{list-style:none;margin:0;padding:0}
+.side-list li{padding:.7rem 0;border-bottom:1px dashed var(--line);font-size:.92rem;color:var(--ink-soft)}
+.side-list li:last-child{border-bottom:0}
+.side-list b{color:var(--brand-2)}
+
+/* 检查清单 */
+.check-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.check-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;transition:.25s;position:relative;overflow:hidden}
+.check-item:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c2d1f5}
+.check-item .chknum{font-size:.78rem;font-weight:800;color:#fff;background:var(--brand);width:28px;height:28px;border-radius:8px;display:grid;place-items:center;margin-bottom:.6rem}
+.check-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.87rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-2)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;margin-bottom:1rem;flex-wrap:wrap}
+.search-box input{
+  flex:1 1 220px;padding:.7rem .9rem;border:1px solid var(--line);border-radius:11px;font-size:.93rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid #b9cbf7;border-color:var(--brand)}
+.entry-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.entry{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.55rem;transition:.25s}
+.entry:hover{transform:translateY(-5px);border-color:#b9cbf7}
+.entry .tagline{font-size:.74rem;letter-spacing:1px;color:var(--brand);font-weight:700}
+.entry h3{font-size:1.02rem;margin:0}
+.entry p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.entry .meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.83rem;color:var(--ink-soft)}
+.like-btn{background:#eef3ff;border:1px solid #d3dffa;color:var(--brand-2);border-radius:999px;padding:.28rem .7rem;font-size:.82rem;cursor:pointer;transition:.2s}
+.like-btn:hover{background:#dde8ff}
+.like-btn.on{background:var(--accent);border-color:var(--accent);color:#2a1a04;font-weight:700}
+.no-result{grid-column:1/-1;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:2rem;text-align:center;color:var(--ink-soft)}
+
+/* FAQ */
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq summary{cursor:pointer;padding:1rem 1.1rem;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem;font-size:.96rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"＋";color:var(--brand);font-weight:700}
+.faq details[open] summary:after{content:"－"}
+.faq .ans{padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.93rem;border-top:1px dashed var(--line);padding-top:.8rem}
+
+/* 工具区 */
+.tool-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--brand-2);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;z-index:95;transition:.3s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Footer */
+footer.site{background:#0e1c3d;color:#c3cfea;padding:2.8rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.12)}
+footer.site h4{color:#fff;font-size:.96rem;margin:0 0 .8rem}
+footer.site p,footer.site li{font-size:.88rem;color:#a9b8dc}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{padding:.24rem 0}
+footer.site a{color:#c3cfea}
+footer.site a:hover{color:#fff}
+.copyright{text-align:center;font-size:.82rem;color:#8497bf;padding-top:1.2rem}
+.foot-logo{font-weight:800;color:#fff;font-size:1.05rem;display:inline-flex;align-items:center;gap:.5rem;margin-bottom:.6rem}
+
+/* 回顶 */
+#top-btn{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.05rem;box-shadow:var(--shadow);
+  opacity:0;transform:translateY(12px);pointer-events:none;transition:.3s;z-index:90;
+}
+#top-btn.show{opacity:1;transform:translateY(0);pointer-events:auto}
+#top-btn:hover{background:var(--brand-2)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .entry-grid{grid-template-columns:repeat(2,1fr)}
+  .check-grid{grid-template-columns:repeat(2,1fr)}
+  .two-col{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.5rem .9rem 1rem;gap:.15rem;
+    display:none;box-shadow:0 14px 24px rgba(20,40,90,.12);
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:.7rem .8rem;font-size:.95rem}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:.9rem}
+  section{padding:2.3rem 0}
+  .entry-grid{grid-template-columns:1fr}
+  .check-grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero{padding:2.6rem 0 2.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"wg999官网入口说明",
+  "alternateName":"wg999官网打开是老网址查询指引",
+  "url":"https://www.example.com/",
+  "description":"关于wg999官网打开是老网址的入口说明与核查方法，提供旧网址识别、缓存清理与最新地址核对指引。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<div id="bar" aria-hidden="true"></div>
+
+<header class="site">
+  <div class="head-inner">
+    <a class="logo" href="#top" aria-label="wg999 首页">
+      <span class="logo-mark">W9</span>
+      <span>wg999</span>
+    </a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main" id="nav" aria-label="主导航">
+      <a href="#intro" class="active">问题说明</a>
+      <a href="#check">自查清单</a>
+      <a href="#entries">入口核对</a>
+      <a href="#faq">常见问答</a>
+      <a href="#tools">工具与分享</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">入口说明 · 旧网址识别 · 访问核对</span>
+        <h1>wg999官网打开是老网址，先确认这四个环节</h1>
+        <p class="lead">不少用户在浏览器里打开 wg999 时，看到的仍是早前的旧网址页面。出现这种情况，通常与本地缓存、访问路径、跳转规则以及保存的书签有关。本页把 wg999 官网打开是老网址的常见成因、判断顺序与核对方法整理成一份清晰的指引，方便逐步排查，避免反复进入同一个失效入口。</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="#check">查看自查清单</a>
+          <a class="btn btn-ghost" href="#entries">对比入口类型</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="要点速览">
+        <h2>要点速览</h2>
+        <ul>
+          <li><span class="dot">01</span> 缓存导致的旧页面残留最为常见</li>
+          <li><span class="dot">02</span> 书签与历史记录可能仍指向旧地址</li>
+          <li><span class="dot">03</span> 跳转链路异常会反复回到旧网址</li>
+          <li><span class="dot">04</span> 核对入口应有明确的来源与说明</li>
+          <li><span class="dot">05</span> 建议使用无痕窗口交叉验证结果</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="页面数据概览">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>4</b><span>主要排查环节</span></div>
+      <div class="stat"><b>6</b><span>入口核对维度</span></div>
+      <div class="stat"><b>8</b><span>常见问答条目</span></div>
+      <div class="stat"><b>100%</b><span>移动端适配</span></div>
+    </div>
+  </div>
+
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">问题说明</div>
+        <h2>为什么会遇到 wg999 官网打开是老网址</h2>
+        <p>从使用习惯、浏览器机制到页面跳转逻辑，旧网址反复出现往往不是单一原因。下面把最常见的几种情况拆开讲清楚，便于对照自己的实际场景。</p>
+      </div>
+      <div class="two-col">
+        <div class="prose">
+          <h3>一、浏览器缓存与本地存储残留</h3>
+          <p>浏览器为了加快访问，会把页面资源、跳转记录甚至入口提示保存在本地。当 wg999 的相关页面发生地址调整后，如果你此前访问过旧网址，浏览器可能仍然直接呈现缓存中的旧版本内容，看上去就像“打开的还是老网址”。这种情况在移动端浏览器、微信内置浏览器以及长期不清理缓存的设备上尤为明显。</p>
+          <p><strong>判断方法：</strong>换用无痕模式或另一台设备打开同一入口。如果无痕模式下呈现的页面与之前不同，基本可以判定为缓存问题，而不是入口本身仍停留在旧网址。</p>
+
+          <h3>二、书签与历史记录固定指向旧地址</h3>
+          <p>很多人习惯把常用入口保存在书签栏或桌面快捷方式。地址一旦更新，这些保存的链接并不会自动跟着变。点击书签照旧进入旧网址，是 wg999 官网打开是老网址这一反馈中占比很高的一种情形。建议逐条检查收藏夹里与 wg999 相关的条目，删除长期打不开或提示跳转失败的项目。</p>
+          <p><strong>判断方法：</strong>手动在地址栏输入入口，而不是点击收藏。若手动输入能进入正常页面，问题多出在保存的链接上。</p>
+
+          <h3>三、跳转链路与域名解析异常</h3>
+          <p>部分入口会经过一层跳转。若跳转目标仍配置为旧地址，用户端就会不断被带回老页面。网络环境不佳、DNS 缓存未刷新、运营商解析差异，也可能让旧地址在短时间内仍可解析。这类问题通常表现为：同一入口在不同网络下表现不一致，或者过一段时间后自行恢复。</p>
+          <p><strong>判断方法：</strong>切换网络环境（例如从移动数据切到 Wi-Fi）再次访问，并留意浏览器地址栏在跳转过程中的变化，记录最终停留的地址。</p>
+
+          <h3>四、第三方页面收录与引导信息滞后</h3>
+          <p>搜索引擎收录、聚合页面以及社群转发的链接存在更新延迟。有些页面仍写着较早的入口信息，用户在搜索后点进去，看到的自然是旧网址内容。对于这类情况，重要的是核对信息来源与更新时间，优先选择标注清晰、说明完整的入口说明页，而不是只看一条孤立链接。</p>
+          <p><strong>判断方法：</strong>观察页面是否提供更新时间、说明文字与入口说明，若信息明显滞后，建议换一个来源再次核对。</p>
+        </div>
+        <aside class="card" aria-label="阅读提示">
+          <h3>排查顺序建议</h3>
+          <ul class="side-list">
+            <li><b>第一步</b>：确认是否点击了旧书签或历史记录</li>
+            <li><b>第二步</b>：切换无痕模式排除缓存影响</li>
+            <li><b>第三步</b>：切换网络环境观察跳转结果</li>
+            <li><b>第四步</b>：核对入口说明页的来源与更新时间</li>
+            <li><b>补充</b>：清理浏览器缓存后重新访问</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="check">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">自查清单</div>
+        <h2>六项快速自查，定位旧网址来源</h2>
+        <p>按照下面的顺序逐项确认，大多数“wg999 官网打开是老网址”的情况都能在几分钟内找到原因。</p>
+      </div>
+      <div class="check-grid">
+        <article class="check-item">
+          <div class="chknum">01</div>
+          <h3>地址栏核对</h3>
+          <p>完整读出地址栏中的域名与路径，而不是只看页面标题。旧地址往往带有不同的前缀或路径片段，仔细比对可以发现差异。</p>
+        </article>
+        <article class="check-item">
+          <div class="chknum">02</div>
+          <h3>无痕模式验证</h3>
+          <p>使用无痕窗口访问同一入口。无痕模式不读取已有缓存，能有效区分是页面本身问题还是本地环境问题。</p>
+        </article>
+        <article class="check-item">
+          <div class="chknum">03</div>
+          <h3>书签逐条清理</h3>
+          <p>打开收藏夹管理，检查与 wg999 相关的条目，删除长期失效或明确指向旧网址的链接，避免反复误入。</p>
+        </article>
+        <article class="check-item">
+          <div class="chknum">04</div>
+          <h3>缓存与站点数据清除</h3>
+          <p>在浏览器设置中清除该站点的图片缓存、Cookie 与站点数据，然后重新加载页面，观察是否仍停留在旧版本。</p>
+        </article>
+        <article class="check-item">
+          <div class="chknum">05</div>
+          <h3>网络环境切换</h3>
+          <p>在移动数据与 Wi-Fi 之间切换，或在电脑端更换网络后重新访问，有助于判断是否为 DNS 解析差异导致。</p>
+        </article>
+        <article class="check-item">
+          <div class="chknum">06</div>
+          <h3>信息来源比对</h3>
+          <p>确认入口说明页是否标注更新时间与来源说明。信息完整、描述具体的页面，可信度通常高于单行链接。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="entries">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">入口核对</div>
+        <h2>按类型查看入口说明与核对要点</h2>
+        <p>不同类型的信息源在“wg999官网打开是老网址”这一问题上表现不同。使用下方筛选与搜索，可以快速找到与你当前情况对应的说明。</p>
+      </div>
+      <div class="search-box">
+        <label for="q" class="skip">搜索入口说明</label>
+        <input id="q" type="search" placeholder="输入关键词，如：缓存、书签、跳转、无痕" autocomplete="off">
+        <button class="btn btn-primary" id="resetBtn" type="button">重置筛选</button>
+      </div>
+      <div class="filters" role="group" aria-label="入口类型筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="cache" type="button">缓存相关</button>
+        <button class="chip" data-filter="bookmark" type="button">书签与历史</button>
+        <button class="chip" data-filter="jump" type="button">跳转链路</button>
+        <button class="chip" data-filter="source" type="button">信息来源</button>
+      </div>
+      <div class="entry-grid" id="entryGrid">
+        <article class="entry" data-cat="cache" data-key="缓存 无痕 旧页面 残留 浏览器">
+          <span class="tagline">缓存相关</span>
+          <h3>本地缓存导致旧页面反复出现</h3>
+          <p>浏览器保存的页面资源与跳转记录会让旧网址内容继续显示。建议清除该站点数据，并用无痕窗口交叉验证一次，确认页面是否已更新。</p>
+          <div class="meta"><span>核对难度：低</span><button class="like-btn" type="button" data-likes="46">有帮助 <span>46</span></button></div>
+        </article>
+        <article class="entry" data-cat="bookmark" data-key="书签 收藏 历史记录 快捷方式">
+          <span class="tagline">书签与历史</span>
+          <h3>收藏夹里仍保存着旧地址</h3>
+          <p>长期保存的收藏项不会随地址更新而变化。逐条检查 wg999 相关书签，删除指向旧网址的项目，改为从入口说明页重新保存。</p>
+          <div class="meta"><span>核对难度：低</span><button class="like-btn" type="button" data-likes="38">有帮助 <span>38</span></button></div>
+        </article>
+        <article class="entry" data-cat="jump" data-key="跳转 域名解析 重定向 网络">
+          <span class="tagline">跳转链路</span>
+          <h3>跳转目标仍配置为旧网址</h3>
+          <p>入口经过重定向时，如果目标地址未更新，就会把访问者带回老页面。留意地址栏的变化过程，并切换网络环境再次确认。</p>
+          <div class="meta"><span>核对难度：中</span><button class="like-btn" type="button" data-likes="29">有帮助 <span>29</span></button></div>
+        </article>
+        <article class="entry" data-cat="source" data-key="信息来源 更新时间 收录 第三方">
+          <span class="tagline">信息来源</span>
+          <h3>第三方页面信息更新滞后</h3>
+          <p>部分聚合页面仍在展示较早的入口信息。判断时应关注页面是否标注更新时间、说明是否具体，避免只依据单条链接判断。</p>
+          <div class="meta"><span>核对难度：中</span><button class="like-btn" type="button" data-likes="33">有帮助 <span>33</span></button></div>
+        </article>
+        <article class="entry" data-cat="cache" data-key="站点数据 Cookie 清理 重置">
+          <span class="tagline">缓存相关</span>
+          <h3>站点数据未彻底清除</h3>
+          <p>只清图片缓存往往不够，Cookie 与本地存储可能仍保留旧入口提示。在浏览器站点设置中清除全部站点数据后重新访问更可靠。</p>
+          <div class="meta"><span>核对难度：低</span><button class="like-btn" type="button" data-likes="41">有帮助 <span>41</span></button></div>
+        </article>
+        <article class="entry" data-cat="jump" data-key="解析 DNS 网络切换 移动数据">
+          <span class="tagline">跳转链路</span>
+          <h3>DNS 缓存未刷新引发解析差异</h3>
+          <p>不同网络下解析结果可能不同，导致旧地址在部分环境仍可打开。切换 Wi-Fi 与移动数据对比结果，可以辅助判断问题所在。</p>
+          <div class="meta"><span>核对难度：中</span><button class="like-btn" type="button" data-likes="24">有帮助 <span>24</span></button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">常见问答</div>
+        <h2>关于旧网址访问的常见疑问</h2>
+        <p>以下问题整理自用户在实际访问中反馈较多的情形，内容以核对方法为主。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>打开后显示的仍是旧网址页面，是入口本身的问题吗？</summary>
+          <div class="ans">不一定。浏览器缓存、书签保存的旧链接以及本地站点数据都可能造成这种表现。建议先用无痕模式访问同一入口，若页面内容不同，多半是本地环境造成的。</div>
+        </details>
+        <details>
+          <summary>清除了缓存为什么还是进入老网址？</summary>
+          <div class="ans">缓存清理通常只影响图片与页面资源，Cookie 与站点存储仍可能保留旧的入口提示。请在站点设置中清除全部站点数据，并检查收藏夹是否还存着旧地址。</div>
+        </details>
+        <details>
+          <summary>手机和电脑打开结果不一致，应该参考哪一个？</summary>
+          <div class="ans">两个结果都有参考价值。差异通常来自缓存状态、网络环境与 DNS 解析的不同。建议在同一网络下用无痕模式分别测试，再对比最终停留的地址栏内容。</div>
+        </details>
+        <details>
+          <summary>如何判断一个入口说明页是否可信？</summary>
+          <div class="ans">关注三点：是否标注更新时间、是否给出具体的核对方法与说明文字、是否提供一致的来源信息。只有一条链接、没有任何说明的页面，可信度相对较低。</div>
+        </details>
+        <details>
+          <summary>搜索引擎里点进去仍是旧网址，还有其他办法吗？</summary>
+          <div class="ans">搜索结果存在收录延迟。可以回到搜索结果列表核对多个来源，观察各页面的更新时间与描述是否一致，避免只依据其中一条结果判断。</div>
+        </details>
+        <details>
+          <summary>切换网络后页面恢复正常，说明什么？</summary>
+          <div class="ans">说明原网络环境中可能存在 DNS 缓存未刷新或解析差异。可以稍后再试，或在设备网络设置中刷新 DNS 配置后重新访问。</div>
+        </details>
+        <details>
+          <summary>是否建议把入口保存为书签？</summary>
+          <div class="ans">可以保存，但建议在确认页面已经是最新版本后再保存，并定期检查书签是否仍然有效。地址更新后，旧的收藏项需要手动替换。</div>
+        </details>
+        <details>
+          <summary>反复遇到旧网址，会不会影响正常访问？</summary>
+          <div class="ans">旧网址本身不会影响设备，但持续停留在旧页面可能造成信息滞后。按本页的自查顺序逐项确认，通常可以快速排除本地环境因素。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">工具与分享</div>
+        <h2>保存本页说明，方便回头核对</h2>
+        <p>排查旧网址问题时常需要再次对照步骤。可以复制本页链接、收藏当前页面，或把要点分享给同样遇到问题的朋友。</p>
+      </div>
+      <div class="card">
+        <h3>使用说明</h3>
+        <p style="color:var(--ink-soft);font-size:.96rem;margin:.2rem 0 0">点击下方按钮可复制当前页面链接，操作结果会在页面底部给出提示。若浏览器不支持自动复制，可手动复制地址栏中的链接。</p>
+        <div class="tool-row">
+          <button class="btn btn-primary" id="copyBtn" type="button">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn" type="button" style="border-color:var(--line);color:var(--brand-2)">生成分享提示</button>
+          <a class="btn btn-ghost" href="#top" style="border-color:var(--line);color:var(--brand-2)">返回页面顶部</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="logo-mark" style="display:inline-grid">W9</span> wg999</div>
+        <p>本页围绕 wg999 官网打开是老网址这一常见问题，整理旧网址识别、缓存清理与入口核对方法，帮助用户逐步确认页面来源。页面内容以说明与核对指引为主，不构成任何承诺。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#intro">问题说明</a></li>
+          <li><a href="#check">自查清单</a></li>
+          <li><a href="#entries">入口核对</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#tools">工具与分享</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关主题</h4>
+        <ul>
+          <li>wg999 旧网址识别</li>
+          <li>wg999 最新地址核对</li>
+          <li>wg999 入口说明</li>
+          <li>浏览器缓存与旧页面</li>
+          <li>入口跳转链路检查</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 wg999 官网入口说明页 · 内容更新时间：2026 年 12 月 3 日</p>
+  </div>
+</footer>
+
+<button id="top-btn" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 导航高亮
+  var navLinks=Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var y=window.scrollY+120, idx=0;
+    sections.forEach(function(s,i){ if(s && s.offsetTop<=y) idx=i; });
+    navLinks.forEach(function(a,i){ a.classList.toggle('active',i===idx); });
+    // 回顶按钮
+    document.getElementById('top-btn').classList.toggle('show',window.scrollY>400);
+    // 进度条
+    var h=document.documentElement.scrollHeight-window.innerHeight;
+    document.getElementById('bar').style.width=(h>0?(window.scrollY/h*100):0)+'%';
+  },{passive:true});
+
+  // 筛选 + 搜索
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var entries=Array.prototype.slice.call(document.querySelectorAll('.entry'));
+  var grid=document.getElementById('entryGrid');
+  var qInput=document.getElementById('q');
+  var current='all';
+
+  function applyFilter(){
+    var kw=(qInput.value||'').trim().toLowerCase();
+    var visible=0;
+    entries.forEach(function(el){
+      var catOK = (current==='all'||el.dataset.cat===current);
+      var kwOK = !kw || (el.dataset.key||'').toLowerCase().indexOf(kw)>-1 || el.textContent.toLowerCase().indexOf(kw)>-1;
+      var show=catOK&&kwOK;
+      el.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    var empty=grid.querySelector('.no-result');
+    if(visible===0){
+      if(!empty){
+        empty=document.createElement('div');
+        empty.className='no-result';
+        empty.textContent='没有匹配的入口说明，请更换关键词或点击“重置筛选”后再试。';
+        grid.appendChild(empty);
+      }
+    }else if(empty){
+      empty.remove();
+    }
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      current=c.dataset.filter;
+      applyFilter();
+    });
+  });
+  qInput.addEventListener('input',applyFilter);
+  document.getElementById('resetBtn').addEventListener('click',function(){
+    qInput.value='';
+    current='all';
+    chips.forEach(function(x){x.classList.toggle('active',x.dataset.filter==='all');});
+    applyFilter();
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.dataset.likes,10);
+      var on=btn.classList.toggle('on');
+      span.textContent = on ? base+1 : base;
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'), tTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(tTimer);
+    tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('已复制本页链接，可以粘贴保存');
+      }).catch(function(){
+        showToast('复制未成功，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    showToast('分享提示：把本页链接发给需要核对入口的朋友即可');
+  });
+
+  // 回顶
+  document.getElementById('top-btn').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
